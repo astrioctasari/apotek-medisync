@@ -57,10 +57,31 @@ Buka `http://127.0.0.1:8000` untuk halaman customer, dan `http://127.0.0.1:8000/
 
 ### 🔑 Akun Demo (hasil seeder)
 
+Data obat & kategori di seeder ini **persis** dari database asli kamu (`apotek_final`): kategori Tablet/Kapsul/Sirup/Salep/Vitamin/Antibiotik, dan obat Bodrex + Amoxicillin 500mg.
+
+Tabel `admin` dan `customer` di file SQL asli kamu masih kosong (belum ada akun), jadi saya tambahkan 1 akun masing-masing supaya bisa langsung dites — silakan hapus/ganti lewat database kapan saja:
+
 | Peran    | ID / Email                  | Password      |
 |----------|------------------------------|---------------|
 | Admin    | `A0001`                      | `admin123`    |
-| Customer | `customer@medisync.test`     | `customer123` |
+| Customer | `customer@apotek.test`       | `customer123` |
+
+### 🐬 Pakai MySQL (seperti setup phpMyAdmin/XAMPP kamu)
+
+Secara default project ini pakai SQLite (tanpa setup apa pun). Kalau kamu mau tetap pakai MySQL persis seperti database `apotek_final` di phpMyAdmin kamu:
+
+1. Buat database kosong bernama `apotek_final` di MySQL (lewat phpMyAdmin atau `CREATE DATABASE apotek_final;`).
+2. **Jangan** import file `.sql` lama secara langsung — struktur tabel `admin`/`customer` di sana kolom `password`-nya cuma `varchar(20)`, terlalu pendek untuk password yang di-hash Laravel (hasilnya 60 karakter, jadi akan terpotong dan login gagal terus). Biarkan Laravel yang membuat tabelnya lewat migration (sudah saya perbaiki panjang kolomnya, sisanya identik).
+3. Edit `.env`, ganti bagian database:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=apotek_final
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+4. Jalankan `php artisan migrate --seed` — ini akan membuat semua tabel (identik dengan punya kamu, plus tabel `personal_access_tokens` untuk sistem login) dan mengisi data kategori & obat yang sama seperti file SQL kamu.
 
 ## 📁 Struktur Penting
 
