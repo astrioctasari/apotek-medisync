@@ -2,7 +2,9 @@
 🔗 Demo: apotek-medisync-production.up.railway.app
 
 Halaman customer (shop, keranjang, checkout, upload resep): buka link di atas ( https://apotek-medisync-production.up.railway.app)
+
 Panel admin (kelola obat, transaksi, verifikasi resep): tambahkan /admin di belakang link →( https://apotek-medisync-production.up.railway.app/admin)
+
 Akun demo admin: A0001 / admin123
 Akun demo customer: customer@apotek.test / customer123
 
