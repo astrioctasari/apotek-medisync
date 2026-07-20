@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4db8ea7582277469a5eb0bc0f96a1117",
+    "content-hash": "f4dbe09ac5bbddf1a0ad59af35d90a39",
     "packages": [
         {
             "name": "brick/math",
@@ -1336,11 +1336,17 @@
         },
         {
             "name": "laravel/sanctum",
-            "version": "4.3.2",
+            "version": "v4.3.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/sanctum.git",
+                "reference": "2a9bccc18e9907808e0018dd15fa643937886b1e"
+            },
             "dist": {
-                "type": "path",
-                "url": "packages/laravel/sanctum",
-                "reference": "0b26bebf53398bfeae80d8f54ec90f7b231262a3"
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/sanctum/zipball/2a9bccc18e9907808e0018dd15fa643937886b1e",
+                "reference": "2a9bccc18e9907808e0018dd15fa643937886b1e",
+                "shasum": ""
             },
             "require": {
                 "ext-json": "*",
@@ -1369,13 +1375,7 @@
                     "Laravel\\Sanctum\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Laravel\\Sanctum\\Tests\\": "tests/",
-                    "Workbench\\App\\": "workbench/app/",
-                    "Workbench\\Database\\Factories\\": "workbench/database/factories/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -1395,10 +1395,7 @@
                 "issues": "https://github.com/laravel/sanctum/issues",
                 "source": "https://github.com/laravel/sanctum"
             },
-            "transport-options": {
-                "symlink": false,
-                "relative": true
-            }
+            "time": "2026-04-30T11:46:25+00:00"
         },
         {
             "name": "laravel/serializable-closure",
