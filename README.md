@@ -6,6 +6,7 @@ Halaman customer (shop, keranjang, checkout, upload resep): buka link di atas ( 
 Panel admin (kelola obat, transaksi, verifikasi resep): tambahkan /admin di belakang link →( https://apotek-medisync-production.up.railway.app/admin)
 
 Akun demo admin: A0001 / admin123
+
 Akun demo customer: customer@apotek.test / customer123
 
 Aplikasi apotek online (customer-facing shop + admin panel) dibangun dengan **Laravel** (REST API) sebagai backend, dan halaman customer/admin sebagai frontend yang terhubung ke API tersebut lewat `fetch()`.
